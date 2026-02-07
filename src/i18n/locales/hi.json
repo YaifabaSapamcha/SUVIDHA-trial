@@ -1,0 +1,123 @@
+{
+  "app": {
+    "title": "एकीकृत नागरिक सेवा कियोस्क",
+    "tagline": "सभी नागरिक सेवाओं के लिए एक बिंदु",
+    "back": "वापस",
+    "home": "होम",
+    "language": "भाषा",
+    "english": "English",
+    "hindi": "हिंदी"
+  },
+  "home": {
+    "welcome": "स्वागत है",
+    "selectService": "शुरू करने के लिए सेवा चुनें",
+    "quickActions": "त्वरित क्रियाएं",
+    "civicServices": "बिजली · गैस · नगर निगम (पानी, कचरा, शिकायतें)",
+    "emergencyInfo": "आपातकाल और सूचनाएं",
+    "adminLogin": "व्यवस्थापक लॉगिन"
+  },
+  "services": {
+    "electricity": "बिजली",
+    "gas": "गैस",
+    "water": "पानी",
+    "sanitation": "स्वच्छता",
+    "grievances": "नगर निगम शिकायतें",
+    "payBill": "बिल भुगतान",
+    "newConnection": "नया कनेक्शन",
+    "submitMeter": "मीटर रीडिंग जमा करें",
+    "registerComplaint": "शिकायत दर्ज करें",
+    "checkStatus": "स्थिति देखें",
+    "viewHistory": "इतिहास देखें"
+  },
+  "bill": {
+    "title": "बिल भुगतान",
+    "consumerId": "उपभोक्ता आईडी",
+    "amount": "राशि (₹)",
+    "payNow": "अभी भुगतान करें",
+    "success": "भुगतान सफल। आप रसीद प्रिंट कर सकते हैं।"
+  },
+  "grievance": {
+    "title": "शिकायत दर्ज करें",
+    "category": "श्रेणी",
+    "description": "विवरण",
+    "submit": "जमा करें",
+    "success": "शिकायत दर्ज हो गई। संदर्भ नंबर प्रदर्शित किया जाएगा।"
+  },
+  "connection": {
+    "title": "नया कनेक्शन अनुरोध",
+    "serviceType": "सेवा प्रकार",
+    "address": "पता",
+    "submit": "अनुरोध जमा करें",
+    "success": "अनुरोध जमा हो गया। आपको एसएमएस के माध्यम से अपडेट मिलेंगे।"
+  },
+  "emergency": {
+    "title": "आपातकाल और सार्वजनिक सूचनाएं",
+    "outages": "बिजली/पानी बंद",
+    "weather": "मौसम चेतावनी",
+    "construction": "निर्माण सूचनाएं",
+    "other": "अन्य सलाह",
+    "noActiveAlerts": "इस समय कोई सक्रिय अलर्ट नहीं।"
+  },
+  "auth": {
+    "login": "लॉगिन",
+    "logout": "लॉगआउट",
+    "consumerId": "उपभोक्ता आईडी / मोबाइल",
+    "otp": "OTP",
+    "getOtp": "OTP प्राप्त करें",
+    "verify": "सत्यापित करें"
+  },
+  "admin": {
+    "title": "व्यवस्थापक डैशबोर्ड",
+    "kioskActivity": "कियोस्क गतिविधि",
+    "reports": "रिपोर्ट",
+    "manageServices": "सेवाओं का प्रबंधन",
+    "sessionsToday": "आज के सत्र",
+    "transactionsToday": "आज के लेनदेन"
+  },
+  "print": {
+    "receipt": "रसीद प्रिंट करें",
+    "summary": "सारांश प्रिंट करें"
+  },
+  "status": {
+    "title": "अनुरोध स्थिति ट्रैक करें",
+    "enterRef": "स्थिति देखने के लिए अपना संदर्भ या शिकायत नंबर डालें।",
+    "referenceId": "संदर्भ / शिकायत नंबर",
+    "track": "स्थिति देखें",
+    "notFound": "इस संदर्भ के लिए कोई अनुरोध नहीं मिला। पुनः प्रयास करें या काउंटर पर जाएं।",
+    "requestDetails": "अनुरोध विवरण",
+    "submitted": "जमा हो गया",
+    "inProgress": "चल रहा है",
+    "underReview": "समीक्षा under",
+    "resolved": "निपटाया गया",
+    "updated": "अंतिम अपडेट",
+    "type": {
+      "grievance": "शिकायत",
+      "connection": "नया कनेक्शन",
+      "payment": "बिल भुगतान",
+      "document_upload": "दस्तावेज़ अपलोड"
+    }
+  },
+  "documents": {
+    "title": "दस्तावेज़ अपलोड करें",
+    "forService": "सेवा के लिए",
+    "selectService": "दस्तावेज़ अपलोड के लिए सेवा चुनें",
+    "chooseFiles": "फ़ाइलें चुनें (PDF, JPG, PNG)",
+    "acceptedFormats": "स्वीकृत: PDF, JPG, PNG",
+    "maxFiles": "अधिकतम {{max}} फ़ाइलें।",
+    "maxSize": "फ़ाइल आकार {{mb}} MB से कम होना चाहिए।",
+    "filesMax": "फ़ाइलें अधिकतम",
+    "selectAtLeastOne": "कृपया कम से कम एक दस्तावेज़ चुनें।",
+    "remove": "फ़ाइल हटाएं",
+    "uploadSubmit": "दस्तावेज़ जमा करें",
+    "success": "दस्तावेज़ सफलतापूर्वक अपलोड हुए। आपको पुष्टि मिलेगी।",
+    "idProof": "पहचान प्रमाण",
+    "addressProof": "पता प्रमाण",
+    "applicationForm": "आवेदन फॉर्म",
+    "other": "अन्य"
+  },
+  "accessibility": {
+    "skipNav": "मुख्य सामग्री पर जाएं",
+    "increaseText": "टेक्स्ट आकार बढ़ाएं",
+    "decreaseText": "टेक्स्ट आकार घटाएं"
+  }
+}

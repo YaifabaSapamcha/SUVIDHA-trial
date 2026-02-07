@@ -1,0 +1,123 @@
+{
+  "app": {
+    "title": "Unified Civic Services KIOSK",
+    "tagline": "One Stop for All Civic Services",
+    "back": "Back",
+    "home": "Home",
+    "language": "Language",
+    "english": "English",
+    "hindi": "हिंदी"
+  },
+  "home": {
+    "welcome": "Welcome",
+    "selectService": "Select a service to begin",
+    "quickActions": "Quick actions",
+    "civicServices": "Electricity · Gas · Municipal (Water, Waste, Grievances)",
+    "emergencyInfo": "Emergency & Alerts",
+    "adminLogin": "Admin Login"
+  },
+  "services": {
+    "electricity": "Electricity",
+    "gas": "Gas",
+    "water": "Water",
+    "sanitation": "Sanitation",
+    "grievances": "Municipal Grievances",
+    "payBill": "Pay Bill",
+    "newConnection": "New Connection",
+    "submitMeter": "Submit Meter Reading",
+    "registerComplaint": "Register Complaint",
+    "checkStatus": "Check Status",
+    "viewHistory": "View History"
+  },
+  "bill": {
+    "title": "Bill Payment",
+    "consumerId": "Consumer ID",
+    "amount": "Amount (₹)",
+    "payNow": "Pay Now",
+    "success": "Payment successful. You may print the receipt."
+  },
+  "grievance": {
+    "title": "Register Grievance",
+    "category": "Category",
+    "description": "Description",
+    "submit": "Submit",
+    "success": "Grievance registered. Reference number will be displayed."
+  },
+  "connection": {
+    "title": "New Connection Request",
+    "serviceType": "Service Type",
+    "address": "Address",
+    "submit": "Submit Request",
+    "success": "Request submitted. You will receive updates via SMS."
+  },
+  "emergency": {
+    "title": "Emergency & Public Alerts",
+    "outages": "Power/Water Outages",
+    "weather": "Weather Alerts",
+    "construction": "Construction Notices",
+    "other": "Other Advisories",
+    "noActiveAlerts": "No active alerts at this time."
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "consumerId": "Consumer ID / Mobile",
+    "otp": "OTP",
+    "getOtp": "Get OTP",
+    "verify": "Verify"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "kioskActivity": "Kiosk Activity",
+    "reports": "Reports",
+    "manageServices": "Manage Services",
+    "sessionsToday": "Sessions Today",
+    "transactionsToday": "Transactions Today"
+  },
+  "print": {
+    "receipt": "Print Receipt",
+    "summary": "Print Summary"
+  },
+  "status": {
+    "title": "Track Request Status",
+    "enterRef": "Enter your reference or complaint number to check status.",
+    "referenceId": "Reference / Complaint Number",
+    "track": "Track Status",
+    "notFound": "No request found for this reference. Try again or visit the counter.",
+    "requestDetails": "Request Details",
+    "submitted": "Submitted",
+    "inProgress": "In Progress",
+    "underReview": "Under Review",
+    "resolved": "Resolved",
+    "updated": "Last updated",
+    "type": {
+      "grievance": "Grievance",
+      "connection": "New Connection",
+      "payment": "Bill Payment",
+      "document_upload": "Document Upload"
+    }
+  },
+  "documents": {
+    "title": "Upload Documents",
+    "forService": "For service",
+    "selectService": "Select service for document upload",
+    "chooseFiles": "Choose files (PDF, JPG, PNG)",
+    "acceptedFormats": "Accepted: PDF, JPG, PNG",
+    "maxFiles": "Maximum {{max}} files allowed.",
+    "maxSize": "File size must be under {{mb}} MB.",
+    "filesMax": "files max",
+    "selectAtLeastOne": "Please select at least one document.",
+    "remove": "Remove file",
+    "uploadSubmit": "Submit Documents",
+    "success": "Documents uploaded successfully. You will receive a confirmation.",
+    "idProof": "ID Proof",
+    "addressProof": "Address Proof",
+    "applicationForm": "Application Form",
+    "other": "Other"
+  },
+  "accessibility": {
+    "skipNav": "Skip to main content",
+    "increaseText": "Increase text size",
+    "decreaseText": "Decrease text size"
+  }
+}
