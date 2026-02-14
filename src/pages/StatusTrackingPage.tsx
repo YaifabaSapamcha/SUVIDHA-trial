@@ -18,6 +18,14 @@ import { useKiosk } from '../context/KioskContext'
 
 type RequestType = 'grievance' | 'connection' | 'payment' | 'document_upload' | null
 
+/** Map stored transaction type (from addTransaction) to display RequestType for status UI */
+const storedTypeToRequestType: Record<string, RequestType> = {
+  grievance: 'grievance',
+  document_upload: 'document_upload',
+  bill_payment: 'payment',
+  new_connection: 'connection',
+}
+
 const statusSteps: Record<string, { labelKey: string; activeStep: number }> = {
   submitted: { labelKey: 'status.submitted', activeStep: 0 },
   inProgress: { labelKey: 'status.inProgress', activeStep: 1 },
@@ -52,13 +60,7 @@ export function StatusTrackingPage() {
 
     if (useLast) {
       const type: RequestType =
-        lastTransaction.type === 'grievance'
-          ? 'grievance'
-          : lastTransaction.type === 'document_upload'
-            ? 'document_upload'
-            : lastTransaction.amount != null
-              ? 'payment'
-              : 'connection'
+        storedTypeToRequestType[lastTransaction.type] ?? 'connection'
       setResult({
         type,
         refId: lastTransaction.id,
